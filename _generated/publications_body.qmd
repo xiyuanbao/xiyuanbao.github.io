@@ -4,9 +4,9 @@
 
 ### 2026
 
-- **Bao, Xiyuan** and Lithgow-Bertelloni, Carolina R. (2026). *Morphology, interactions, and evolution of laminar thermal plumes revealed by four-dimensional velocity measurements and analysis: Application to Earth's mantle.* **Geochemistry, Geophysics, Geosystems**. Accepted. [arXiv](https://arxiv.org/abs/2609.33042)
+- **Bao, Xiyuan** and Lithgow-Bertelloni, Carolina R. (2026). *Morphology, interactions, and evolution of laminar thermal plumes revealed by time-resolved volumetric velocity measurements and analysis: Application to Earth's mantle.* **Geochemistry, Geophysics, Geosystems**. [DOI](https://doi.org/10.1029/2026GC013259) [arXiv](https://arxiv.org/abs/2609.33042)
 
-- **Bao, Xiyuan** and Lithgow-Bertelloni, Carolina R. (2026). *A method for measuring and analyzing four-dimensional flow fields in viscous Rayleigh-Benard Convection.* **Geochemistry, Geophysics, Geosystems**. Accepted. [arXiv](https://arxiv.org/abs/2609.33036)
+- **Bao, Xiyuan** and Lithgow-Bertelloni, Carolina R. (2026). *A method for measuring and analyzing four-dimensional flow fields in viscous Rayleigh-Benard Convection.* **Geochemistry, Geophysics, Geosystems**. [DOI](https://doi.org/10.1029/2025GC012802) [arXiv](https://arxiv.org/abs/2609.33036)
 
 - Powell, Robert, Cederberg, Gabriel, Dangendorf, Sönke, Lucas, Erica, **Bao, Xiyuan**, Creveling, Jessica, Tsuji, Steven, Tsuji, Leonard and Mitrovica, Jerry X. (2026). *Disproportionate sea level rise in small island developing states of the Pacific and Indian Oceans driven by Greenland and Antarctic ice mass loss.* **Communications Earth \& Environment**. [DOI](https://doi.org/10.1038/s43247-026-04132-4)
 
@@ -50,17 +50,23 @@
 
 - **Bao, Xiyuan**, Mousavi, Mostafa, Latychev, Konstantin and Mitrovica, Jerry. *An exact finite-state representation of viscoelastic memory for accelerated sea-level modeling: SLEvolve v1.0.* submitted [arXiv](https://arxiv.org/abs/2610.23762)
 
-- **Bao, Xiyuan**, Coulson, Sophie, Valencic, Natasha, Mousavi, Mostafa, Dangendorf, Sönke, Lloyd, Andrew and Mitrovica, Jerry. *Neural Operators Reveal Scale-Dependent Limits on Recovering Greenland Ice Loss from Sea-Level Fingerprints.* submitted [arXiv](https://arxiv.org/abs/2610.23748)
+- **Bao, Xiyuan**, Coulson, Sophie, Valencic, Natasha, Mousavi, Mostafa, Dangendorf, Sönke, Lloyd, Andrew and Mitrovica, Jerry. *Neural Operators Reveal Scale-Dependent Limits on Recovering Greenland Ice Loss from Sea-Level Fingerprints.* Under review [arXiv](https://arxiv.org/abs/2610.23748)
+
+- Wurmser, Sylvie S., Al Asad, Manar, **Bao, Xiyuan**, Creveling, Jessica, Mitrovica, Jerry X. and Tryon, Christian A.. *Reopening the Southern Gate: Early Pleistocene Sea Level and Hominin Dispersal Across the Red Sea.* In revision for **PNAS**
 
 - Cai, Ronghua, **Bao, Xiyuan**, Foley, Stephen F., Giuliani, Andrea, Jiang, Shihao, Pearson, D. Graham and Liu, Jingao. *Evidence for a highly fusible fundamental constituent in the convective mantle.* In Revision
-
-- Wurmser, Sylvie S., Al Asad, Manar, **Bao, Xiyuan**, Creveling, Jessica, Mitrovica, Jerry X. and Tryon, Christian A.. *Reopening the Southern Gate: Early Pleistocene Sea Level and Hominin Dispersal Across the Red Sea.* Under review at **PNAS**
 
 - Wei Wang, Xubo Zhang, Feng Xu, Zihua Cheng, **Xiyuan Bao**, Andreas Stracke, Caicai Zha, Fan Zhan and Jian Lin. *Ultra-depleted mantle beneath the Marion Rise and its implications for ocean rise uplift.* submitted
 
 
 
 ## Manuscripts in preparation
+
+- **Bao, Xiyuan**. *SLEvolve-Adjoint: A Unified Laplace-Domain Framework for Efficient Discrete Adjoints of Sea Level, Mantle Rheology, and Polar Motion.*
+
+- **Bao, Xiyuan** and Mitrovica, Jerry X.. *SLEvolve3D: GPU-Accelerated Three-Dimensional Glacial Isostatic Adjustment and Adjoint Modeling via Laplace-Domain Corrections.*
+
+- **Bao, Xiyuan**, Mitrovica, Jerry X., Dangendorf, Sönke and Kopp, Robert. *Sea-Level Fingerprints of Large-Scale Inland Water Storage: Coastal Trade-offs and Adjoint Sensitivity.*
 
 - **Bao, Xiyuan**, Cao, Zebin, Gourley, Kenneth Christopher, Gutierrez, Sara, Liang, Yuanyuan, Zhou, Dongyuan, Buffett, Bruce A, Mittal, Tushar, Li, Jie, Pierrehumbert, Raymond, Schaefer, Laura, Orman, James Van and Foley, Bradford J. *Coupled Evolution of Earth's Hydrogen Distribution and Thermal History.*
 

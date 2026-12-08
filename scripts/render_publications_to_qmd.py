@@ -180,6 +180,9 @@ def fmt_entry(e, category: str) -> str:
 
     if link_target:
         pieces.append(f"[{label}]({link_target})")
+    eprint = (e.get("eprint", "") or "").strip()
+    if is_published and eprint:
+        pieces.append(f"[arXiv](https://arxiv.org/abs/{eprint})")
 
     return " ".join(pieces).strip()
 

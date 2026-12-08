@@ -2,6 +2,7 @@
 % Rules:
 %   - Published entries need year and month (sorted by year+month descending).
 %   - Accepted but not yet out: keep keywords = {published} and add pubstate = {Accepted}; url may point to arXiv.
+%   - Optional eprint = {arXiv id} on a published entry adds an extra arXiv button next to the DOI.
 %   - Every entry needs keywords = {published|submitted|inprep} and topic = {...}.
 %   - topic values: "mantle dynamics", "interior–surface coupling", "geodynamical methods".
 %   - No \emph, \textbf or \href in any field.
@@ -14,12 +15,16 @@ keywords = {published},
 topic = {mantle dynamics, geodynamical methods},
 author = {Bao, Xiyuan and Lithgow-Bertelloni, Carolina R.},
 author+an = {1=corresponding},
-title = {Morphology, interactions, and evolution of laminar thermal plumes revealed by four-dimensional velocity measurements and analysis: Application to Earth's mantle},
+title = {Morphology, interactions, and evolution of laminar thermal plumes revealed by time-resolved volumetric velocity measurements and analysis: Application to Earth's mantle},
 journal = {Geochemistry, Geophysics, Geosystems},
-pubstate = {Accepted},
+volume = {27},
+number = {12},
+pages = {e2026GC013259},
 year = {2026},
 month = {12},
-url = {https://arxiv.org/abs/2609.33042},
+doi = {10.1029/2026GC013259},
+url = {https://doi.org/10.1029/2026GC013259},
+eprint = {2609.33042},
 }
 
 @article{b7Bao2023c,
@@ -29,10 +34,14 @@ author = {Bao, Xiyuan and Lithgow-Bertelloni, Carolina R.},
 author+an = {1=corresponding},
 title = {A method for measuring and analyzing four-dimensional flow fields in viscous Rayleigh-Benard Convection},
 journal = {Geochemistry, Geophysics, Geosystems},
-pubstate = {Accepted},
+volume = {27},
+number = {12},
+pages = {e2025GC012802},
 year = {2026},
 month = {12},
-url = {https://arxiv.org/abs/2609.33036},
+doi = {10.1029/2025GC012802},
+url = {https://doi.org/10.1029/2025GC012802},
+eprint = {2609.33036},
 }
 
 @article{a7Bao2025a,
@@ -213,6 +222,30 @@ author+an = {1=corresponding},
 title = {Coupled Evolution of Earth's Hydrogen Distribution and Thermal History},
 }
 
+@misc{bao2027f,
+keywords = {inprep},
+topic = {interior–surface coupling},
+author = {Bao, Xiyuan and Mitrovica, Jerry X. and Dangendorf, Sönke and Kopp, Robert},
+author+an = {1=corresponding},
+title = {Sea-Level Fingerprints of Large-Scale Inland Water Storage: Coastal Trade-offs and Adjoint Sensitivity},
+}
+
+@misc{bao2027b,
+keywords = {inprep},
+topic = {interior–surface coupling, geodynamical methods},
+author = {Bao, Xiyuan and Mitrovica, Jerry X.},
+author+an = {1=corresponding},
+title = {SLEvolve3D: GPU-Accelerated Three-Dimensional Glacial Isostatic Adjustment and Adjoint Modeling via Laplace-Domain Corrections},
+}
+
+@misc{bao2027a,
+keywords = {inprep},
+topic = {interior–surface coupling, geodynamical methods},
+author = {Bao, Xiyuan},
+author+an = {1=corresponding},
+title = {SLEvolve-Adjoint: A Unified Laplace-Domain Framework for Efficient Discrete Adjoints of Sea Level, Mantle Rheology, and Polar Motion},
+}
+
 % ---------------- Submitted (displayed in reverse file order) ----------------
 
 @misc{a1Zhang2023b,
@@ -223,20 +256,20 @@ title = {Ultra-depleted mantle beneath the Marion Rise and its implications for 
 howpublished = {submitted},
 }
 
-@misc{Sylvie2026,
-keywords = {submitted},
-topic = {interior–surface coupling},
-author = {Wurmser, Sylvie S. and Al Asad, Manar and Bao, Xiyuan and Creveling, Jessica and Mitrovica, Jerry X. and Tryon, Christian A.},
-title = {Reopening the Southern Gate: Early Pleistocene Sea Level and Hominin Dispersal Across the Red Sea},
-howpublished = {Under review at PNAS},
-}
-
 @misc{b6Cai2025a,
 keywords = {submitted},
 topic = {mantle dynamics},
 author = {Cai, Ronghua and Bao, Xiyuan and Foley, Stephen F. and Giuliani, Andrea and Jiang, Shihao and Pearson, D. Graham and Liu, Jingao},
 title = {Evidence for a highly fusible fundamental constituent in the convective mantle},
 howpublished = {In Revision},
+}
+
+@misc{Sylvie2026,
+keywords = {submitted},
+topic = {interior–surface coupling},
+author = {Wurmser, Sylvie S. and Al Asad, Manar and Bao, Xiyuan and Creveling, Jessica and Mitrovica, Jerry X. and Tryon, Christian A.},
+title = {Reopening the Southern Gate: Early Pleistocene Sea Level and Hominin Dispersal Across the Red Sea},
+howpublished = {In revision for PNAS},
 }
 
 
@@ -247,7 +280,7 @@ topic = {interior–surface coupling, geodynamical methods},
 author = {Bao, Xiyuan and Coulson, Sophie and Valencic, Natasha and Mousavi, Mostafa and Dangendorf, Sönke and Lloyd, Andrew and Mitrovica, Jerry},
 author+an = {1=corresponding},
 title = {Neural Operators Reveal Scale-Dependent Limits on Recovering Greenland Ice Loss from Sea-Level Fingerprints},
-howpublished = {submitted},
+howpublished = {Under review},
 url = {https://arxiv.org/abs/2610.23748},
 }
 
